@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sum of Two Numbers</title>
+</head>
+<body>
+
+<h2>Sum Calculator</h2>
+<p id="result"></p>
+
+<script>
+    // Taking input from the user
+    let num1 = Number(prompt("Enter first number:"));
+    let num2 = Number(prompt("Enter second number:"));
+
+    // Anonymous function (function expression)
+    let calculateSum = function(a, b) {
+
+        // Input validation
+        if (isNaN(a) || isNaN(b)) {
+            document.getElementById("result").innerHTML =
+                "Invalid input! Please enter valid numbers.";
+        } else {
+            let sum = a + b;
+            document.getElementById("result").innerHTML =
+                "The sum of the two numbers is: " + sum;
+        }
+    };
+
+    // Calling the function
+    calculateSum(num1, num2);
+</script>
+
+</body>
+</html>

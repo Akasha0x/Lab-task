@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sum and Product</title>
+</head>
+<body>
+
+<h2>Sum and Product Calculator</h2>
+<p id="result"></p>
+
+<script>
+    let num1 = parseFloat(prompt("Enter the first number:"));
+    let num2 = parseFloat(prompt("Enter the second number:"));
+
+    function calculateSumAndProduct(a, b) {
+        let sum = a + b;
+        let product = a * b;
+        return { sum: sum, product: product };
+    }
+    let result = calculateSumAndProduct(num1, num2);
+
+    // 4. Display the results on the webpage
+    document.getElementById("result").innerHTML =
+        "Sum: " + result.sum + "<br>" +
+        "Product: " + result.product;
+</script>
+
+</body>
+</html>
